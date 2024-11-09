@@ -3,6 +3,8 @@ Darren's opinions:
 1. Attending many of the presentations at MICRO 2024 felt like the either the research topic or storytelling of the research was uninspiring at time. Part of this could be due to my own lack of knowledge in the specific field but the motivation was unclear at times. The presentations felt very result driven or process driven. There were very few that proposed a problem and genuinely showed an 'inspiring' change. In our recapped conversation, part of this could be due to student not knowing full problem background, presentation skills, slide flow, or too broad problem. Just a though.
 2. High value in networking with new folks. Reflecting, need to catch up on literature and gain an understanding of each Professor's area of expertise. At times, it was difficult to ask/share details of work in which I am not an expert in. 🤔
 
+Zhichen's notes:
+You can check the notes from my notion [link](https://www.notion.so/GPU-compiler-ML-1306f2783e1680e599b6e2edd473c489?pvs=4)
 
 # <mark>Workshops & Tutorials</makr>
 ## ChipYard, Aurora, FireSim - Darren, Jingqun
