@@ -1,3 +1,1 @@
-Welcome to the pncel.github.io wiki!
-
-- [[Conferences]]
+This wiki has been deactivated. PNCEL members please go to pncel/wiki (private) instead.
